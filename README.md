@@ -196,10 +196,10 @@ https://youtube.com/shorts/VEZl5tDMFSs
 
 ## Integrantes — Equipe Hexamind
 
-- Beatriz Amaral Carneiro
-- Anne Stefanie Fernandes da Cruz
-- Maria Eduarda Diniz Coelho da Fonseca
-- Sofia Estrela Bernardes
+- Beatriz Amaral Carneiro | @beatrizamc
+- Anne Stefanie Fernandes da Cruz | @annestefanie
+- Maria Eduarda Diniz Coelho da Fonseca | @DudaD1niz
+- Sofia Estrela Bernardes | @sofiaestrelab
 
 ---
 
