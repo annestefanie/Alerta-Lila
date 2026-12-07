@@ -193,6 +193,8 @@ https://alertalila.onrender.com/
 ## Tutorial - Youtube
 https://youtube.com/shorts/VEZl5tDMFSs
 
+## Pitch e Apresentação
+https://canva.link/j7lsmvmcvz3aj4w
 
 ## Integrantes — Equipe Hexamind
 
