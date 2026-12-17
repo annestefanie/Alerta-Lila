@@ -198,10 +198,10 @@ https://canva.link/j7lsmvmcvz3aj4w
 
 ## Integrantes — Equipe Hexamind
 
-- Beatriz Amaral Carneiro | @beatrizamc
-- Anne Stefanie Fernandes da Cruz | @annestefanie
-- Maria Eduarda Diniz Coelho da Fonseca | @DudaD1niz
-- Sofia Estrela Bernardes | @sofiaestrelab
+- Beatriz Amaral Carneiro | [@beatrizamc](https://github.com/beatrizamc)
+- Anne Stefanie Fernandes da Cruz | [@annestefanie](https://github.com/annestefanie)
+- Maria Eduarda Diniz Coelho da Fonseca | [@DudaD1niz](https://github.com/DudaD1niz)
+- Sofia Estrela Bernardes | [@sofiaestrelab](https://github.com/sofiaestrelab)
 
 ---
 
